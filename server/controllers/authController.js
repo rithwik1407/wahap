@@ -6,7 +6,7 @@ const User = require("../models/user");
 const PendingSignup = require("../models/pendingSignup");
 const { signJwt } = require("../services/jwt");
 
-const OTP_EXPIRY_MINUTES = 1;
+const OTP_EXPIRY_MINUTES = 10;
 const JWT_EXPIRY = "7d";
 
 // ─── helpers ─────────────────────────────────────────────────────────────────
